@@ -1,9 +1,9 @@
 # Maintainer: Moi <name AT fai DOT fr>
 
 pkgname=thorvg-jnd
-pkgver=1.1.3.20261015
-pkgrel=3
-_ver_release="1.1.3"
+pkgver=1.1.4.20261119
+pkgrel=1
+_ver_release="1.1.4"
 _name_release="thorvg-${_ver_release}"
 pkgdesc="Portable library designed for rendering vector-based scenes and animations, including SVG and Lottie formats"
 url="https://github.com/thorvg/thorvg"
@@ -20,7 +20,7 @@ options=('!debug')
 source=("thorvg-${_ver_release}.tar.gz"
         "Diff-Blender-thorvg-diff.patch"
 )
-sha256sums=('ba9957aeeadb4151d4486f11c638ae118c00210fa4906daa7b30143aa341e690'
+sha256sums=('efd8162187992d2ab33851a6da1668f05e2b5e725b307b344d2c1bdff44d7b0d'
             'd55f02c7d8a502d1bd20f2f2f69d35c57c93e1a61d774980332f53faf01b8d13'
 )
 
