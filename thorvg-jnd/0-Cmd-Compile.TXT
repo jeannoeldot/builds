@@ -110,7 +110,7 @@ $ mkdir /tmp/srcp
 $ tar -xzf thorvg-1.1.3.tar.gz -C /tmp/srcp
 
 !!! VOIR
-!!! /0-DataLinux/05-builds-dir-git/blender/build_files/build_environment/thorvg.cmake
+!!! /0-DataLinux/05-builds-dir-git/blender/build_files/build_environment/cmake/thorvg.cmake
 
 1) kwrite /tmp/srcp/thorvg-1.1.3/meson.build &
 

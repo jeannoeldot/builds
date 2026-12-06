@@ -1,9 +1,9 @@
 # Maintainer: Moi <name AT fai DOT fr>
 
 pkgname=embree-jnd
-pkgver=4.4.1.20260402
+pkgver=4.5.0.20261117
 pkgrel=1
-_ver_release="4.4.1"
+_ver_release="4.5.0"
 _name_release="embree-${_ver_release}"
 pkgdesc="High Performance Ray Tracing Kernels"
 url="https://github.com/embree"
@@ -18,7 +18,7 @@ provides=('embree')
 options=('!debug')
 source=("embree-${_ver_release}.tar.gz"
 )
-sha256sums=('dcf338cc61b636c871ccf370e673bfd380c5ecb71ce49ad50f28e1d4ec9995dc'
+sha256sums=('6692fdf2b55831ac58732459443336d709974051d7ec642b3e1fcf06271b5eea'
 )
 
 build() {
