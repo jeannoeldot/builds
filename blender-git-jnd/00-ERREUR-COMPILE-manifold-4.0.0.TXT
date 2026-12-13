@@ -1,0 +1,23 @@
+
+[ 81%] Building CXX object source/blender/blenkernel/CMakeFiles/bf_blenkernel.dir/intern/curve_deform.cc.o
+/build/blender-git-jnd/src/blender/source/blender/geometry/intern/mesh_boolean_manifold.cc: In function ‘void blender::geometry::boolean::dump_meshgl_for_debug(const manifold::MeshGL&)’:
+/build/blender-git-jnd/src/blender/source/blender/geometry/intern/mesh_boolean_manifold.cc:160:11:
+error: ‘const manifold::MeshGL’ {aka ‘const struct manifold::MeshGLP<float>’} has no member named ‘tolerance’
+  160 |   if (mgl.tolerance != 0) {
+      |           ^~~~~~~~~
+/build/blender-git-jnd/src/blender/source/blender/geometry/intern/mesh_boolean_manifold.cc:161:52:
+error: ‘const manifold::MeshGL’ {aka ‘const struct manifold::MeshGLP<float>’} has no member named ‘tolerance’
+  161 |     std::cout << indent << "m.tolerance = " << mgl.tolerance << ";\n";
+      |                                                    ^~~~~~~~~
+[ 81%] Building CXX object source/blender/depsgraph/CMakeFiles/bf_depsgraph.dir/intern/eval/deg_eval_runtime_backup_sequencer.cc.o
+make[2]: *** [source/blender/geometry/CMakeFiles/bf_geometry.dir/build.make:275: source/blender/geometry/CMakeFiles/bf_geometry.dir/intern/mesh_boolean_manifold.cc.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+
+make[1]: *** [CMakeFiles/Makefile2:9779: source/blender/geometry/CMakeFiles/bf_geometry.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+
+[ 87%] Built target bf_blenkernel
+make: *** [Makefile:166: all] Error 2
+make: Leaving directory '/build/blender-git-jnd/src/blender/build'
+==> ERROR: A failure occurred in build().
+    Aborting...
