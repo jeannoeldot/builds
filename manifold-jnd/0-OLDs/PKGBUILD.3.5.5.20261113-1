@@ -1,0 +1,48 @@
+# Maintainer: Moi <name AT fai DOT fr>
+
+pkgname=manifold-jnd
+pkgver=3.5.5.20261113
+pkgrel=1
+_ver_release="3.5.5"
+_name_release="manifold-${_ver_release}"
+pkgdesc="Geometry library dedicated to creating and operating on manifold triangle meshes"
+url="https://github.com/elalish/manifold"
+arch=('x86_64')
+license=('Apache-2.0')
+depends=('glibc' 'libgcc' 'libstdc++' 'onetbb'
+)
+makedepends=('cmake' 'python'
+)
+conflicts=('manifold' 'manifold-git-jnd')
+provides=('manifold')
+#options=(staticlibs)
+options=('!debug')
+source=("manifold-${_ver_release}.tar.gz"
+)
+sha256sums=('e4542acaa8852e7151928a78f908711bf30f4da5132c0f735f1ba739997e19d1'
+)
+
+build() {
+  cd "${_name_release}"
+
+  cmake \
+    -Bbuild \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_CXX_FLAGS_RELEASE:STRING=-DNDEBUG \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_INSTALL_LIBDIR=lib \
+    -DCMAKE_SKIP_RPATH=ON \
+    -DMANIFOLD_CROSS_SECTION=OFF \
+    -DMANIFOLD_DOWNLOADS=OFF \
+    -DMANIFOLD_PAR=ON \
+    -DMANIFOLD_TEST=OFF \
+    -DMANIFOLD_CBIND=OFF \
+    -DMANIFOLD_JSBIND=OFF
+  make -C build
+}
+
+package() {
+  cd "${_name_release}"
+  
+  DESTDIR="${pkgdir}" make -C build install
+}

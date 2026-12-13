@@ -1,9 +1,9 @@
 # Maintainer: Moi <name AT fai DOT fr>
 
 pkgname=manifold-jnd
-pkgver=3.5.5.20261113
+pkgver=4.0.0.20261209
 pkgrel=1
-_ver_release="3.5.5"
+_ver_release="4.0.0"
 _name_release="manifold-${_ver_release}"
 pkgdesc="Geometry library dedicated to creating and operating on manifold triangle meshes"
 url="https://github.com/elalish/manifold"
@@ -19,7 +19,7 @@ provides=('manifold')
 options=('!debug')
 source=("manifold-${_ver_release}.tar.gz"
 )
-sha256sums=('e4542acaa8852e7151928a78f908711bf30f4da5132c0f735f1ba739997e19d1'
+sha256sums=('9de660d74004d2fd0ee13f5c05638069130e3ca9afc4ef75d2089283788ab13e'
 )
 
 build() {
@@ -32,7 +32,6 @@ build() {
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DCMAKE_INSTALL_LIBDIR=lib \
     -DCMAKE_SKIP_RPATH=ON \
-    -DMANIFOLD_CROSS_SECTION=OFF \
     -DMANIFOLD_DOWNLOADS=OFF \
     -DMANIFOLD_PAR=ON \
     -DMANIFOLD_TEST=OFF \
